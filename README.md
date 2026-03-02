@@ -1,6 +1,6 @@
 # Chaos Toolkit Executor
 
-The Chaos Toolkit Executor is a component of the MiSArch Experiment Tool and is responsible for running Chaos Toolkit failures of an experiment.
+The Chaos Toolkit Executor is a component of the Ceres and is responsible for running Chaos Toolkit failures of an experiment.
 It provides a REST API to trigger Gatling executions.
 
 ## Documentation
